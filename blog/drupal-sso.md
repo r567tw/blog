@@ -1,5 +1,5 @@
 ---
-title: 原來可以這麼寫：在 Drupal 串接 SSO 的血淚史(1)
+title: 原來可以這麼寫：在 Drupal 串接 SSO 的血淚史
 date: "2026-04-01 01:49:35+00:00"
 tags:
   - job
