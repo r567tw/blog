@@ -16,10 +16,7 @@ export default function HomepageBody() {
         />
         <div>
           <p>
-            一名台東囝仔、軟體工程師，曾當過短暫的 Python 和 Golang
-            工程師，更擔任 PHP 工程師多年。
-            <br />
-            樂意分享有任何關於台東旅遊、軟體工程、人生總總的問題。
+            一名台東囝仔、深耕 PHP／Laravel 多年的軟體工程師，也曾任 Python 與 Golang 工程師，樂於分享台東旅遊、軟體工程與生活經驗。
           </p>
           <ul>
             <li>興趣：閱讀、騎腳踏車 / 旅行、看棒球</li>
