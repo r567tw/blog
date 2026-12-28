@@ -2,7 +2,7 @@
 sidebar_position: 3
 ---
 
-## Design Pattern
+# Design Pattern
 
 ### 監聽者模式
 

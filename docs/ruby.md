@@ -1,6 +1,6 @@
 ---
 title: Ruby
-sidebar_position: 7
+sidebar_position: 8
 ---
 
 ## Ruby 基礎
